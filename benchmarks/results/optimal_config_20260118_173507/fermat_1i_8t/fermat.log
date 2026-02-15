@@ -1,0 +1,260 @@
+
+================================================================================
+Batch Factorization: FERMAT
+  Started: 2026-01-18 17:35:08
+  Test cases: 1
+  Concurrent instances: 1
+  Threads per instance: 8
+  Total threads: 8
+  Timeout per case: 300.0s
+  Status log interval: 60.0s
+================================================================================
+
+[Instance 1] 🚀 [Instance 1] Started at 2026-01-18 17:35:08
+[Instance 1]    n=1522605027922533360535618378132637429718068114961380688657908494580122963258952897654000350692006139 | Threads: 8 | Timeout: 300.0s
+[Instance 1] Attempting Fermat factorization (8 processes)...
+[Instance 1] Status updates every 60 seconds
+[Instance 1] Timeout: 300 seconds (5.0 minutes)
+[Instance 1] Divide-and-conquer 'a' ranges:
+[Instance 1]   Total range: a_min=39020571855401265512289573339484371018905006900195 to a_max=304521005584506672107123675626527485943613622992276137731581698916024592651790579530800070138401228 (range=304521005584506672107123675626527485943613622992237117159726297650512303078451095159781165131501033)
+[Instance 1]   Thread 0: a_start=39020571855401265512289573339484371018905006900198 to a_max=43503000797786665879458494672164501338350129005608052234220803560603647335422929106269069251706882
+[Instance 1]   Thread 1: a_start=43503000797786665879458494672164501338350129005608052234220803560603647335422929106269069251706882 to a_max=87006001595573331758916989344329002676700258011216104468441607121207294670845858212538138503413762
+[Instance 1]   Thread 2: a_start=87006001595573331758916989344329002676700258011216104468441607121207294670845858212538138503413762 to a_max=130509002393359997638375484016493504015050387016824156702662410681810942006268787318807207755120642
+[Instance 1]   Thread 3: a_start=130509002393359997638375484016493504015050387016824156702662410681810942006268787318807207755120642 to a_max=174012003191146663517833978688658005353400516022432208936883214242414589341691716425076277006827522
+[Instance 1]   Thread 4: a_start=174012003191146663517833978688658005353400516022432208936883214242414589341691716425076277006827522 to a_max=217515003988933329397292473360822506691750645028040261171104017803018236677114645531345346258534402
+[Instance 1]   Thread 5: a_start=217515003988933329397292473360822506691750645028040261171104017803018236677114645531345346258534402 to a_max=261018004786719995276750968032987008030100774033648313405324821363621884012537574637614415510241282
+[Instance 1]   Thread 6: a_start=261018004786719995276750968032987008030100774033648313405324821363621884012537574637614415510241282 to a_max=304521005584506672107123675626527485943613622992276137731581698916024592651790579530800070138401230
+[Instance 1]   Thread 7: a_start=304085975576528762625503364680062294582645492925843223015216213689455474337058927173922364921479170 to a_max=304521005584506672107123675626527485943613622992276137731581698916024592651790579530800070138401228
+
+📊 [2026-01-18 17:36:08] Batch Status Update #1
+   Elapsed: 1.0 min
+   Completed: 0/1
+   Remaining: 1
+   Success rate: 0.0%
+[Instance 1] 📊 [2026-01-18 17:36:08] Status Update #1
+[Instance 1]    Elapsed: 1.0 min | Remaining: 4.0 min
+[Instance 1]    Total checks: 0.00M | Rate: 0.00M/s
+[Instance 1] 📊 [2026-01-18 17:37:08] Status Update #2
+[Instance 1]    Elapsed: 2.0 min | Remaining: 3.0 min
+[Instance 1]    Total checks: 265.31M | Rate: 2.21M/s
+[Instance 1]    Instance 1 | Thread 0 | position=39020571855401265512289573339484371018905275305042 | position_cycles=67,101,212 | iterations=44,734,141
+[Instance 1]    Instance 1 | Thread 1 | position=43503000797786665879458494672164501338350129005608052234220803560603647335422929106269069443531326 | position_cycles=47,956,112 | iterations=31,970,741
+[Instance 1]    Instance 1 | Thread 2 | position=87006001595573331758916989344329002676700258011216104468441607121207294670845858212538138688358114 | position_cycles=46,236,089 | iterations=30,824,059
+[Instance 1]    Instance 1 | Thread 3 | position=130509002393359997638375484016493504015050387016824156702662410681810942006268787318807207945454302 | position_cycles=47,583,416 | iterations=31,722,277
+[Instance 1]    Instance 1 | Thread 4 | position=174012003191146663517833978688658005353400516022432208936883214242414589341691716425076277193374214 | position_cycles=46,636,674 | iterations=31,091,115
+[Instance 1]    Instance 1 | Thread 5 | position=217515003988933329397292473360822506691750645028040261171104017803018236677114645531345346448497738 | position_cycles=47,490,835 | iterations=31,660,556
+[Instance 1]    Instance 1 | Thread 6 | position=261018004786719995276750968032987008030100774033648313405324821363621884012537574637614415699491242 | position_cycles=47,312,491 | iterations=31,541,660
+[Instance 1]    Instance 1 | Thread 7 | position=304085975576528762625503364680062294582645492925843223015216213689455474337058927173922365112062266 | position_cycles=47,645,775 | iterations=31,763,849
+
+📊 [2026-01-18 17:37:08] Batch Status Update #2
+   Elapsed: 2.0 min
+   Completed: 0/1
+   Remaining: 1
+   Success rate: 0.0%
+[Instance 1] 📊 [2026-01-18 17:38:08] Status Update #3
+[Instance 1]    Elapsed: 3.0 min | Remaining: 2.0 min
+[Instance 1]    Total checks: 531.17M | Rate: 2.95M/s
+[Instance 1]    Instance 1 | Thread 0 | position=39020571855401265512289573339484371018905544224354 | position_cycles=134,331,040 | iterations=89,554,026
+[Instance 1]    Instance 1 | Thread 1 | position=43503000797786665879458494672164501338350129005608052234220803560603647335422929106269069632493714 | position_cycles=95,196,709 | iterations=63,464,472
+[Instance 1]    Instance 1 | Thread 2 | position=87006001595573331758916989344329002676700258011216104468441607121207294670845858212538138878525038 | position_cycles=93,777,820 | iterations=62,518,546
+[Instance 1]    Instance 1 | Thread 3 | position=130509002393359997638375484016493504015050387016824156702662410681810942006268787318807208134023974 | position_cycles=94,725,834 | iterations=63,150,555
+[Instance 1]    Instance 1 | Thread 4 | position=174012003191146663517833978688658005353400516022432208936883214242414589341691716425076277384966506 | position_cycles=94,534,747 | iterations=63,023,164
+[Instance 1]    Instance 1 | Thread 5 | position=217515003988933329397292473360822506691750645028040261171104017803018236677114645531345346636575974 | position_cycles=94,510,394 | iterations=63,006,929
+[Instance 1]    Instance 1 | Thread 6 | position=261018004786719995276750968032987008030100774033648313405324821363621884012537574637614415888340230 | position_cycles=94,524,738 | iterations=63,016,491
+[Instance 1]    Instance 1 | Thread 7 | position=304085975576528762625503364680062294582645492925843223015216213689455474337058927173922365302111022 | position_cycles=95,157,964 | iterations=63,438,642
+
+📊 [2026-01-18 17:38:08] Batch Status Update #3
+   Elapsed: 3.0 min
+   Completed: 0/1
+   Remaining: 1
+   Success rate: 0.0%
+[Instance 1] 📊 [2026-01-18 17:39:08] Status Update #4
+[Instance 1]    Elapsed: 4.0 min | Remaining: 1.0 min
+[Instance 1]    Total checks: 797.89M | Rate: 3.32M/s
+[Instance 1]    Instance 1 | Thread 0 | position=39020571855401265512289573339484371018905812357470 | position_cycles=201,364,319 | iterations=134,242,879
+[Instance 1]    Instance 1 | Thread 1 | position=43503000797786665879458494672164501338350129005608052234220803560603647335422929106269069822923854 | position_cycles=142,804,244 | iterations=95,202,829
+[Instance 1]    Instance 1 | Thread 2 | position=87006001595573331758916989344329002676700258011216104468441607121207294670845858212538139069670630 | position_cycles=141,564,218 | iterations=94,376,145
+[Instance 1]    Instance 1 | Thread 3 | position=130509002393359997638375484016493504015050387016824156702662410681810942006268787318807208323722522 | position_cycles=142,150,471 | iterations=94,766,980
+[Instance 1]    Instance 1 | Thread 4 | position=174012003191146663517833978688658005353400516022432208936883214242414589341691716425076277576500222 | position_cycles=142,418,176 | iterations=94,945,450
+[Instance 1]    Instance 1 | Thread 5 | position=217515003988933329397292473360822506691750645028040261171104017803018236677114645531345346826581754 | position_cycles=142,011,839 | iterations=94,674,559
+[Instance 1]    Instance 1 | Thread 6 | position=261018004786719995276750968032987008030100774033648313405324821363621884012537574637614416077589578 | position_cycles=141,837,075 | iterations=94,558,049
+[Instance 1]    Instance 1 | Thread 7 | position=304085975576528762625503364680062294582645492925843223015216213689455474337058927173922365492231322 | position_cycles=142,688,039 | iterations=95,125,359
+
+📊 [2026-01-18 17:39:09] Batch Status Update #4
+   Elapsed: 4.0 min
+   Completed: 0/1
+   Remaining: 1
+   Success rate: 0.0%
+[1/1] ✗ n=1522605027922533360535618378132637429718068114961380688657908494580122963258952897654000350692006139 (300.4428s)
+    → Error: [Errno 32] Broken pipe
+
+================================================================================
+Batch completed at 2026-01-18 17:40:09
+  Total time: 301.39s (5.0 minutes)
+  Started: 2026-01-18 17:35:08
+  Success: 0/1
+  Failed: 1/1
+================================================================================
+
+✓ Results saved to /Users/jhuth/Develop/personal/prime-triangle/benchmarks/results/optimal_config_20260118_173507/fermat_1i_8t/fermat_rsa100.csv
+
+================================================================================
+SUMMARY STATISTICS
+================================================================================
+
+Total cases: 1
+Successful: 0 (0.0%)
+Failed: 1 (100.0%)
+
+Failures:
+  n=1522605027922533360535618378132637429718068114961380688657908494580122963258952897654000350692006139: [Errno 32] Broken pipe
+
+================================================================================
+DETAILED SUMMARY (FERMAT)
+================================================================================
+
+Total Positions Covered: 1,196,838,381
+Total Checks: 1,594,369,999
+Estimated Completion: N/A (processes terminated before final summary)
+================================================================================
+
+Process SpawnProcess-2:3:
+Process SpawnProcess-2:9:
+Process SpawnProcess-2:6:
+Process SpawnProcess-2:2:
+Process SpawnProcess-2:8:
+Process SpawnProcess-2:5:
+Process SpawnProcess-2:4:
+Process SpawnProcess-2:7:
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 101, in get
+    res = self._recv_bytes()
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 222, in recv_bytes
+    buf = self._recv_bytes(maxlength)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 447, in _recv_bytes
+    buf = self._recv(4)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/connection.py", line 412, in _recv
+    chunk = read(handle, to_read)
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/concurrent/futures/process.py", line 242, in _process_worker
+    call_item = call_queue.get(block=True)
+KeyboardInterrupt
+KeyboardInterrupt
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/queues.py", line 100, in get
+    with self._rlock:
+         ^^^^^^^^^^^
+  File "/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/synchronize.py", line 97, in __enter__
+    return self._semlock.__enter__()
+           ~~~~~~~~~~~~~~~~~~~~~~~^^
+KeyboardInterrupt
+/opt/homebrew/Cellar/python@3.14/3.14.0_1/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:297: UserWarning: resource_tracker: There appear to be 5 leaked semaphore objects to clean up at shutdown: {'/mp-n9np4lwd', '/mp-970muq42', '/mp-vi2ibt8n', '/mp-5w9icv5o', '/mp-_q4ruh40'}
+  warnings.warn(

@@ -1,0 +1,3 @@
+# Results directory structure:
+# - rsa100_YYYYMMDD_HHMMSS/ : RSA-100 factorization runs (keep)
+# - archive/ : Old test runs (optional, can be deleted)

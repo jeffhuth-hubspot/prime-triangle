@@ -1,0 +1,25 @@
+
+================================================================================
+Batch Factorization: FERMAT
+  Started: 2026-01-18 14:51:45
+  Test cases: 1
+  Concurrent instances: 2
+  Threads per instance: 4
+  Total threads: 8
+  Timeout per case: 60.0s
+  Status log interval: 10.0s
+================================================================================
+
+Traceback (most recent call last):
+  File "/Users/jhuth/Develop/personal/prime-triangle/benchmarks/batch_factor.py", line 768, in <module>
+    main()
+    ~~~~^^
+  File "/Users/jhuth/Develop/personal/prime-triangle/benchmarks/batch_factor.py", line 741, in main
+    results = run_batch(
+        test_cases,
+    ...<5 lines>...
+        args.log_interval,
+    )
+  File "/Users/jhuth/Develop/personal/prime-triangle/benchmarks/batch_factor.py", line 393, in run_batch
+    from fermat_factor import get_row
+ModuleNotFoundError: No module named 'fermat_factor'
