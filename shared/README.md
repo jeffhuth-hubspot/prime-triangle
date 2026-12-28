@@ -19,6 +19,8 @@ Quadratic sequence analysis and generation.
 
 ### stars_of_prime.py
 Stars of Prime pattern finder - hexagonal arrangements in the Prime Triangle.
+See [stars_of_prime.md](stars_of_prime.md) for the rules, model and the related scripts
+(`star_search.py`, `star_formula.py`, `validate_model.py`).
 
 ## Data Files
 
