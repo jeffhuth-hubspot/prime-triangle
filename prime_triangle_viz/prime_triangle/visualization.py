@@ -50,6 +50,7 @@ def create_data_source(
         "n_str": [str(g["tile"].n) for g in geometries],
         "row": [g["tile"].row for g in geometries],
         "position": [g["tile"].position for g in geometries],
+        "gap": [g["tile"].gap for g in geometries],
         "is_prime": [g["tile"].to_hover_dict()["is_prime"] for g in geometries],
         "is_composite": [g["tile"].to_hover_dict()["is_composite"] for g in geometries],
         "is_semiprime_2": [
